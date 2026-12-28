@@ -1,0 +1,1 @@
+# pixiv-skip-jump-confirmation

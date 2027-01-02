@@ -1,5 +1,6 @@
 # Pixiv Skip Jump
 
+![CI](https://github.com/elsenchai/pixiv-skip-jump/actions/workflows/lint.yml/badge.svg)
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 ![Version](https://img.shields.io/badge/version-1.1-orange.svg)
 

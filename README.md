@@ -14,7 +14,7 @@ A lightweight, zero-dependency userscript that immediately skips Pixiv's `jump.p
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (or Violentmonkey).
-2. Click `pixiv-skip-jump.user.js` in this repo and choose **Raw** to install.
+2. Click `pixiv-skip-jump.js` in this repo and choose **Raw** to install.
 
 ## License
 

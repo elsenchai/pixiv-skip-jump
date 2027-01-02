@@ -1,26 +1,29 @@
-name: Lint
+name: Lint & Check
 
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+on: [push, pull_request]
 
 jobs:
-  lint:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install ESLint
         run: npm install --no-save eslint globals
 
-      - name: Check JS syntax
+      - name: Syntax check userscript
         run: node --check pixiv-skip-jump.js
 
       - name: Run ESLint
         run: npx eslint pixiv-skip-jump.js
+
+      - name: Check for leftover debug statements
+        run: |
+          if grep -qE "\b(console\.log|debugger)\b" pixiv-skip-jump.js; then
+            echo "Error: Remove console.log/debugger from pixiv-skip-jump.js"
+            exit 1
+          fi

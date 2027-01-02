@@ -2,7 +2,7 @@ import globals from 'globals';
 
 export default [
     {
-        files: ['*.user.js'],
+        files: ['*.js'],
         languageOptions: {
             ecmaVersion: 2022,
             sourceType: 'script',

@@ -20,7 +20,7 @@ jobs:
         run: npm install --no-save eslint globals
 
       - name: Check JS syntax
-        run: node --check pixiv-skip-jump.user.js
+        run: node --check pixiv-skip-jump.js
 
       - name: Run ESLint
-        run: npx eslint pixiv-skip-jump.user.js
+        run: npx eslint pixiv-skip-jump.js

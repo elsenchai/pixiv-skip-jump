@@ -1,8 +1,11 @@
 // ==UserScript==
 // @name         Pixiv Skip Jump Confirmation
-// @namespace    https://github.com/your-username/pixiv-skip-jump
-// @version      1.1
+// @namespace    https://github.com/elsenchai/pixiv-skip-jump
+// @version      1.2
 // @description  Immediately skips Pixiv's jump.php outbound redirect confirmation page.
+// @license      GPL-3.0-or-later
+// @homepageURL  https://github.com/elsenchai/pixiv-skip-jump
+// @supportURL   https://github.com/elsenchai/pixiv-skip-jump/issues
 // @match        https://www.pixiv.net/jump.php?*
 // @grant        none
 // @run-at       document-start
